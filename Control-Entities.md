@@ -8,13 +8,22 @@ By default all RealityUI Entities are quite large. This is used to standardize t
 ## RUISwitch
 ![RUISwitch toggle example](https://github.com/maxxfrazer/RealityUI/blob/main/media/switches_combined.gif?raw=true)
 
-### Example
+### Examples
+
+```swift
+let newSwitch = RUISwitch()
+```
 
 ```swift
 let newSwitch = RUISwitch(
-  RUI: [RUIComponent](#ruicomponent)(respondsToLighting: true),
+  RUI: RUIComponent(respondsToLighting: true),
   changedCallback: { mySwitch in
-    print("switch is \(mySwitch.isOn ? "" : "not ") on")
+    differentEntity.model?.materials = [
+      SimpleMaterial(
+        color: mySwitch.isOn ? .green : .red,
+        isMetallic: false
+      )
+    ]
   }
 )
 ```
@@ -39,10 +48,18 @@ An interactive track to represent an interpolated value.
 
 ![RUISlider with light responsiveness](https://github.com/maxxfrazer/RealityUI/blob/main/media/slider_light.gif?raw=true)
 
-### Example
+### Examples
 
 ```swift
 let newSlider = RUISlider()
+```
+
+```swift
+let newSlider = RUISlider(
+  slider: SliderComponent(startingValue: 0.9, isContinuous: true)
+) { (slider, _) in
+  differentEntity.scale.x = slider.value + 0.1
+}
 ```
 
 ## RUIButton
