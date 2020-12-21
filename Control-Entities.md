@@ -1,6 +1,7 @@
 The idea for these entities is to offer more ways to add controls to the 3d scene, and away from the screen space we're used to for 2D apps. These may become more necessary in the future with any alternative hardware (🤓), but for now can still let users interact with the  AR scene without breaking the immersion.
 
 All of these entities have natural touch controls which are (almost) automatically enabled when adding to your scene.
+To enable them you just need to call `RealityUI.enableGestures(.all, on: arView)`. You can replace `.all` with `.longTouch`, `.tap`, or `[.longTouch, .tap]` as you see fit, to minimise the gesture recognisers on your ARView.
 
 ## RUISwitch
 
