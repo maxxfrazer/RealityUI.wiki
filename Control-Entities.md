@@ -6,6 +6,9 @@ By default all RealityUI Entities are quite large. This is used to standardize t
 
 
 ## RUISwitch
+
+Add a 3D toggle to your RealityKit app, to easily toggle something on or off in your scene.
+
 ![RUISwitch toggle example](https://github.com/maxxfrazer/RealityUI/blob/main/media/switches_combined.gif?raw=true)
 
 ### Examples
