@@ -31,7 +31,7 @@ Adding to your RealityKit scene:
 ```swift
 // IMPORTANT: Required to enable RealityUI tap gesture
 // Only needs to be called once per ARView.
-arView.enableRealityUIGestures(.tap)
+RealityUI.enableGestures(.tap, on: arView)
 
 let testAnchor = AnchorEntity(world: [0, 0, -1])
 
