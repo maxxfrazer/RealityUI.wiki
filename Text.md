@@ -1,6 +1,6 @@
 With RUIText you can easily create an Entity with the specified text placed with its bounding box centre at the middle of your entity.
 
-[See the documentation here.](https://maxxfrazer.github.io/RealityUI/Classes/RUIText.html)
+[See RUIText documentation here.](https://maxxfrazer.github.io/RealityUI/Classes/RUIText.html)
 
 With the very simplest example, you could just write `RUIText(with: "hello")`, and the result will be an Entity containing a mesh of the word "hello", with the origin being the centre of the mesh bounding box. Other properties include colour, font, and width and height dimensions for purposes of text wrapping.
 
