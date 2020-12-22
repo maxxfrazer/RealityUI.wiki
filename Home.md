@@ -24,8 +24,32 @@ The User Interface controls in this repository so far are made to be familiar to
 
 ## Content
 
-- Installation
-- Usage
+- [Installation](#installation)
+- [Usage](#usage)
 - [Control Entities](https://github.com/maxxfrazer/RealityUI/wiki/Control-Entities)
 - [Gestures](https://github.com/maxxfrazer/RealityUI/wiki/Gestures)
 - [Animations](https://github.com/maxxfrazer/RealityUI/wiki/Animations)
+
+
+## Installation
+
+### Swift Package Manager
+
+Add the URL of this repository to your Xcode 11+ Project under `Project > Swift Packages`.
+
+`https://github.com/maxxfrazer/RealityUI.git`
+
+## Usage
+
+Add `import RealityUI` to the top of your swift file to start.
+
+#### Registering RealityUI Components
+
+All components used in RealityUI must be registered before they are used, simply call `RealityUI.registerComponents()` anywhere in your app before any classes starting with `RUI` are initialised to avoid issues with that. For more information on what is meant by registering components [see Apple's documentation here](https://developer.apple.com/documentation/realitykit/component/3243766-registercomponent).
+
+#### Activating Gestures
+
+If you plan on using RUISwitch or RUIStepper, then you should at least enable `.tap`
+RUISlider uses `.pan`, but I would just recommend using `.all` to avoid issues, as these will inevitably move around ad RealityUI develops, and will not interfere with the rest of your RealityKit scene.
+
+`RealityUI.enableGestures(.all, on: arView)`
