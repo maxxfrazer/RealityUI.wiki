@@ -1,3 +1,5 @@
+Add new gestures to your RealityKit entities without worrying about adding your own gesture recognisers.
+
 ## Turn
 RealityKit offers a 2 finger rotate gesture, but it can be a little awkward to use two fingers on a phone while looking at something in AR.
 [HasTurnTouch](https://maxxfrazer.github.io/RealityUI/Protocols/HasTurnTouch.html) adds a way to rotate something in any axis you like with just one finger.
