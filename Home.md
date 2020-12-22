@@ -27,5 +27,5 @@ The User Interface controls in this repository so far are made to be familiar to
 - Installation
 - Usage
 - [Control Entities](https://github.com/maxxfrazer/RealityUI/wiki/Control-Entities)
-- Gestures
+- [Gestures](https://github.com/maxxfrazer/RealityUI/wiki/Gestures)
 - [Animations](https://github.com/maxxfrazer/RealityUI/wiki/Animations)
