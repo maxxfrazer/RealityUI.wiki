@@ -7,6 +7,8 @@ To enable them you just need to call `RealityUI.enableGestures(.all, on: arView)
 
 Add a 3D toggle to your RealityKit app, to easily toggle something on or off in your scene.
 
+[See the documentation here.](https://maxxfrazer.github.io/RealityUI/Classes/RUISwitch.html)
+
 ![RUISwitch toggle example](https://github.com/maxxfrazer/RealityUI/blob/main/media/switches_combined.gif?raw=true)
 
 ### Examples
@@ -32,6 +34,8 @@ let newSwitch = RUISwitch(
 ## RUIStepper
 RUIStepper is used to increment or decrement a value.
 
+[See the documentation here.](https://maxxfrazer.github.io/RealityUI/Classes/RUIStepper.html)
+
 ![RUIStepper example](https://github.com/maxxfrazer/RealityUI/blob/main/media/stepper_light.gif?raw=true)
 
 ### Example
@@ -46,6 +50,8 @@ let stepper = RUIStepper(upTrigger: { _ in
 
 ## RUISlider
 An interactive track to represent an interpolated value.
+
+[See the documentation here.](https://maxxfrazer.github.io/RealityUI/Classes/RUISlider.html)
 
 ![RUISlider with light responsiveness](https://github.com/maxxfrazer/RealityUI/blob/main/media/slider_light.gif?raw=true)
 
@@ -66,6 +72,8 @@ let newSlider = RUISlider(
 ## RUIButton
 
 RUIButton is used to initiate a specified action. The action here will only trigger if the gesture begins on a button, and also ends on the same button. This is similar to the [touchUpInside UIControl Event](https://developer.apple.com/documentation/uikit/uicontrol/event/1618236-touchupinside).
+
+[See the documentation here.](https://maxxfrazer.github.io/RealityUI/Classes/RUIButton.html)
 
 ![RUIButton example](https://github.com/maxxfrazer/RealityUI/blob/main/media/button_light.gif?raw=true)
 
