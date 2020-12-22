@@ -27,7 +27,7 @@ class KeyModel: Entity, HasTurnTouch, HasModel {
 Adding the class that uses HasTurnTouch:
 
 ```swift
-// IMPORTANT: Required to enable RealityUI tap gesture
+// IMPORTANT: Required to enable RealityUI long touch gestures
 // Only needs to be called once per ARView.
 RealityUI.enableGestures(.longTouch, on: arView)
 
@@ -39,7 +39,7 @@ arView.scene.addAnchor(testAnchor)
 
 ## Tap
 
-Let RealityUI easily take care of the raycasting to find taps in your RealityKit scenes with [HasClick](https://maxxfrazer.github.io/RealityUI/Protocols/HasClick.html).
+Let RealityUI easily take care of the raycasting to find where any taps on your ARView end up in your RealityKit scenes with [HasClick](https://maxxfrazer.github.io/RealityUI/Protocols/HasClick.html).
 
 For this gesture you need to have also run `RealityUI.enableGestures(.tap, on: arView)` at least once on your ARView.
 
