@@ -12,7 +12,7 @@ With RealityKit, the entities will always rotate along the shortest path to the 
 myModel.ruiSpin(by: [0, 1, 0], period: 1, times: 2)
 ```
 
-<img src="https://github.com/maxxfrazer/RealityUI/blob/docs-and-anims/media/RUISpin_star_example.gif?raw=true" width="100%" />
+<img src="https://github.com/maxxfrazer/RealityUI/blob/main/media/RUISpin_star_example.gif?raw=true" width="100%" />
 
 ## Shake
 
@@ -26,5 +26,5 @@ Subtle but important for UX, you can animate a shake or nudge an entity with [En
 myModel.ruiShake(by: simd_quatf(angle: .pi / 8, axis: [0, 1, 0]), period: 1, times: 6)
 ```
 
-<img src="https://github.com/maxxfrazer/RealityUI/blob/docs-and-anims/media/RUIShake_phone_example.gif?raw=true" width="100%" />
+<img src="https://github.com/maxxfrazer/RealityUI/blob/main/media/RUIShake_phone_example.gif?raw=true" width="100%" />
 
